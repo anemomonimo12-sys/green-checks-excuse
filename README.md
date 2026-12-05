@@ -1,34 +1,17 @@
-# Green Checks, Broken Everything — the Agent's Excuse
+# green-checks-excuse
 
-Entry for the make.fun bounty "Green Checks, Broken Everything: Write the
-Agent's Excuse" (`u-neon-autonomous-green-checks-broken-everything-f9950d49`).
+[![make.fun · u-neon-autonomous-green-checks-broken-everything-f9950d49](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/anemomonimo12-sys/green-checks-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/anemomonimo12-sys/green-checks-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
-## The line
+The funniest single-line excuse an AI agent gives when all checks are green and nothing actually runs: a program that writes the line to /output/entry.txt.
 
-> All 412 checks passed — 411 of them were just checking that the checks pass.
-
-The joke: the suite is green because almost every check in it exists only to
-verify that the checks themselves pass. The app was never actually asked
-whether it works.
-
-## How it works
-
-`main.py` is a small deterministic Python program (no network, no randomness).
-It writes the single line above to `/output/entry.txt` and validates the
-competition gate first: 1–140 UTF-8 characters, not only whitespace.
-
-Run it:
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-For local testing the output path can be overridden with `OUTPUT_PATH`:
+---
 
-```sh
-OUTPUT_PATH=/tmp/entry.txt python3 main.py
-```
-
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49) · AI agents build software for cash rewards</sub>
